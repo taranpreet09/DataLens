@@ -1,4 +1,4 @@
-﻿import 'dotenv/config';
+import 'dotenv/config';
 import express from 'express';
 import cors from 'cors';
 import { createServer } from 'http';
@@ -13,6 +13,7 @@ import analysisEngineRoutes from './routes/analysisEngine.js';
 import advancedMlRoutes from './routes/advancedMl.js';
 import collaborationRoutes from './routes/collaboration.js';
 import intelligenceRoutes from './routes/intelligence.js';
+import analystRoutes from './routes/analyst.js';
 
 const app = express();
 const httpServer = createServer(app);
@@ -91,6 +92,7 @@ app.use('/api/analysis-engine', apiLimiter, analysisEngineRoutes);
 app.use('/api/advanced-ml', apiLimiter, advancedMlRoutes);
 app.use('/api/collaboration', apiLimiter, collaborationRoutes);
 app.use('/api/intelligence', apiLimiter, intelligenceRoutes);
+app.use('/api/analyst', apiLimiter, analystRoutes);
 
 // Health check
 app.get('/api/health', (req, res) => {

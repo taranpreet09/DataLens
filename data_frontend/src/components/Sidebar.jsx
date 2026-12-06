@@ -1,4 +1,4 @@
-﻿import { NavLink } from 'react-router-dom';
+import { NavLink } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 
 export default function Sidebar({ isOpen, onClose }) {
@@ -55,6 +55,11 @@ export default function Sidebar({ isOpen, onClose }) {
               className={({ isActive }) => (isActive ? activeLinkClasses : inactiveLinkClasses)}>
               <span className="material-symbols-outlined">auto_awesome</span>
               AI Insights
+            </NavLink>
+            <NavLink to="/ai-analyst" onClick={handleNavClick}
+              className={({ isActive }) => (isActive ? activeLinkClasses : inactiveLinkClasses)}>
+              <span className="material-symbols-outlined">psychology</span>
+              AI Analyst
             </NavLink>
             <NavLink to="/reports" onClick={handleNavClick}
               className={({ isActive }) => (isActive ? activeLinkClasses : inactiveLinkClasses)}>

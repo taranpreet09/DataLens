@@ -1,0 +1,4 @@
+{
+  "watch": ["server.js", "config", "middleware", "models", "routes", "services", ".env"],
+  "ext": "js,mjs,cjs,json,env"
+}

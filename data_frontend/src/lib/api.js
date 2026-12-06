@@ -1,4 +1,4 @@
-﻿/**
+/**
  * API client for the Data Lens backend.
  * Handles auth headers, error parsing, and provides typed methods for each endpoint.
  */
@@ -156,6 +156,20 @@ export const intelligenceApi = {
   /** Health probe — returns { bedrock, python, model } */
   health: () => request('/api/intelligence/health'),
 
+  /** Proactive auto-generated dataset insights strip */
+  proactiveInsights: (datasetId, regenerate = false) =>
+    request(`/api/intelligence/${datasetId}/insights`, {
+      method: 'POST',
+      body: { regenerate },
+    }),
+
+  /** Multi-turn conversational AI Data Analyst chat */
+  chat: (datasetId, { message, history = [], actionId = null }) =>
+    request(`/api/intelligence/${datasetId}/chat`, {
+      method: 'POST',
+      body: { message, history, actionId },
+    }),
+
   /** Natural language query → AnalysisIntent + result + narrative */
   nlQuery: (datasetId, question) =>
     request(`/api/intelligence/${datasetId}/nl-query`, {
@@ -183,4 +197,14 @@ export const intelligenceApi = {
 
   /** Fetch a previously generated EDA report */
   edaGet: (datasetId) => request(`/api/intelligence/${datasetId}/eda`),
+};
+
+// ─── Dedicated AI Analyst API ─────────────────────────────────────────────────
+
+export const analystApi = {
+  chat: ({ dataset_id, messages, dataset_summary }) =>
+    request('/api/analyst/chat', {
+      method: 'POST',
+      body: { dataset_id, messages, dataset_summary },
+    }),
 };

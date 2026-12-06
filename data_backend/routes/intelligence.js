@@ -118,8 +118,8 @@ router.get('/health', wrap(async (req, res) => {
   let model = cfg.modelId;
 
   if (cfg.enabled) {
-    if (!process.env.GEMINI_API_KEY) {
-      llmStatus = 'error';
+    if (!cfg.credentialsResolved) {
+      llmStatus = 'not_configured';
     } else {
       try {
         const { invokeModel } = await import('../services/geminiClient.js');
@@ -144,12 +144,58 @@ router.get('/health', wrap(async (req, res) => {
     }
   }
 
-  res.json({ llm: llmStatus, python: pythonStatus, model });
+  res.json({
+    llm: llmStatus,
+    provider: cfg.provider,
+    aiConfigured: cfg.credentialsResolved,
+    python: pythonStatus,
+    model,
+  });
 }));
 
 // ─── Auth middleware applied to all remaining routes ─────────────────────────
 
 router.use(authMiddleware);
+
+// ─── Proactive Auto-Generated Insights ───────────────────────────────────────
+
+router.get('/:datasetId/insights', wrap(async (req, res) => {
+  const dataset = await lookupDataset(req);
+  const { generateProactiveInsights } = await import('../services/aiInsightsService.js');
+  const result = await generateProactiveInsights({
+    dataset,
+    userId: req.userId,
+    regenerate: req.query.regenerate === 'true',
+  });
+  res.json(result);
+}));
+
+router.post('/:datasetId/insights', wrap(async (req, res) => {
+  const dataset = await lookupDataset(req);
+  const { generateProactiveInsights } = await import('../services/aiInsightsService.js');
+  const result = await generateProactiveInsights({
+    dataset,
+    userId: req.userId,
+    regenerate: Boolean(req.body?.regenerate),
+  });
+  res.json(result);
+}));
+
+// ─── Multi-Turn Conversational AI Analyst Chat ───────────────────────────────
+
+router.post('/:datasetId/chat', wrap(async (req, res) => {
+  const dataset = await lookupDataset(req);
+  const { message, history, actionId } = req.body || {};
+  const { chatWithDataset } = await import('../services/aiInsightsService.js');
+  const result = await chatWithDataset({
+    dataset,
+    userId: req.userId,
+    message,
+    history,
+    actionId,
+  });
+  res.json(result);
+}));
 
 // ─── 5a — Natural Language Query ─────────────────────────────────────────────
 

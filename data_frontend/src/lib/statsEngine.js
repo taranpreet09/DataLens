@@ -1,4 +1,4 @@
-﻿// ─── Data Lens Eval 1 — Stats Engine ────────────────────────────────────────────
+// ─── Data Lens Eval 1 — Stats Engine ────────────────────────────────────────────
 // Pure computation module. Zero React dependencies. Zero side effects.
 // Exports a single function: computeAllStats(headers, rows) => DatasetStats
 
@@ -42,34 +42,37 @@ function detectColumnTypes(headers, rows) {
   const types = {};
   // Excel date heuristic: serial numbers in 1900-01-01 (1) to 2099-12-31 (~73050) range.
   const looksLikeExcelSerial = (n) => Number.isFinite(n) && n >= 1 && n <= 73050 && n === Math.round(n * 1e6) / 1e6;
-  const NAME_HINTS_DATE = /^(date|day|month|year|timestamp|time|datetime|created|updated|dt|on)$|_(date|day|time|timestamp|dt)$|(date|timestamp|datetime)_/i;
+  const NAME_HINTS_DATE = /^(date|day|month|year|timestamp|time|datetime|created|updated|dt|on)$|_(date|day|time|timestamp|dt|at)$|(date|timestamp|datetime)_/i;
+  const NAME_HINTS_ID = /(^id$|_id$|id$|^index$|_index$|^code$|^key$|uuid|sku)/i;
+  const PREFIXED_ID_RE = /^[A-Za-z]{1,12}[-_#]\d+$/;
 
   for (const h of headers) {
     const allVals = rows.map(r => r[h]);
     const nonNull = allVals.filter(v => v !== null && v !== '');
     if (nonNull.length === 0) { types[h] = 'text'; continue; }
 
+    const uniqueSetAll = new Set(nonNull.map(String));
+    const uniquenessRatioAll = uniqueSetAll.size / rows.length;
+    const nameHintsDate = NAME_HINTS_DATE.test(h);
+    const nameHintsId = NAME_HINTS_ID.test(h);
+
+    if (nameHintsId && !nameHintsDate && uniquenessRatioAll > 0.85) {
+      types[h] = 'id';
+      continue;
+    }
+
     const nums = nonNull.filter(v => typeof v === 'number' || (!isNaN(Number(v)) && String(v).trim() !== ''));
     const numRatio = nums.length / nonNull.length;
 
-    // Date check — accepts:
-    //   • ISO/parseable strings (2024-01-15, 2024-01-15T10:30:00, Jan 15 2024)
-    //   • Excel serial numbers when column name suggests a date
-    // Plus: at least one parsed date must land in a plausible year window
-    // (1900-2100), which rejects numeric codes that happen to parse via
-    // new Date('01') etc.
-    const nameHintsDate = NAME_HINTS_DATE.test(h);
     let hasReasonableYear = false;
     const dateCount = nonNull.filter(v => {
       let d = null;
       if (typeof v === 'number') {
-        // Numeric value: treat as date only if column name hints AND value looks like a serial
         if (!nameHintsDate || !looksLikeExcelSerial(v)) return false;
         d = new Date(Math.round((v - 25569) * 86400 * 1000));
       } else {
         const s = String(v).trim();
-        if (s === '') return false;
-        // Reject plain integer-like strings unless name hints + Excel serial
+        if (s === '' || PREFIXED_ID_RE.test(s)) return false;
         if (!isNaN(Number(s)) && /^-?\d+(\.\d+)?$/.test(s)) {
           if (!nameHintsDate || !looksLikeExcelSerial(Number(s))) return false;
           d = new Date(Math.round((Number(s) - 25569) * 86400 * 1000));
@@ -84,8 +87,7 @@ function detectColumnTypes(headers, rows) {
     }).length;
     const dateRatio = dateCount / nonNull.length;
 
-    // Date wins when ratio > 0.7 AND at least one parsed date has a plausible year.
-    if (dateRatio > 0.7 && hasReasonableYear) { types[h] = 'date'; continue; }
+    if (dateRatio > 0.7 && hasReasonableYear && !nameHintsId) { types[h] = 'date'; continue; }
 
     if (numRatio > 0.7) {
       // Check if ID column: high uniqueness + likely identifiers
@@ -557,9 +559,16 @@ function computeHistograms(rows, numCols, numericStats) {
 // ─── Step 10: Time Series Analysis ─────────────────────────────────────────────
 
 function computeTimeSeries(rows, dateCols, numCols, numericStats) {
-  if (!dateCols.length || !numCols.length) return null;
+  const validDateCols = (dateCols || []).filter(
+    (c) => !/(^id$|_id$|id$|^index$|_index$)/i.test(c)
+  );
+  if (!validDateCols.length || !numCols.length) return null;
 
-  const dateCol = dateCols[0];
+  const dateCol = validDateCols.find((col) => {
+    const sample = rows.slice(0, 20).map((r) => String(r[col] ?? '').trim()).filter(Boolean);
+    return sample.some((s) => !/^\d+$/.test(s) && !/^[A-Za-z]{1,12}[-_#]\d+$/.test(s));
+  });
+  if (!dateCol) return null;
   const primaryCol = findPrimaryNumericCol(numCols, numericStats);
   if (!primaryCol) return null;
 

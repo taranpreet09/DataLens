@@ -6,6 +6,7 @@ import LandingPage from './pages/LandingPage'
 import Home from './pages/Home'
 import Workspace from './pages/Workspace'
 import AIInsights from './pages/Aiinsights'
+import AiAnalyst from './pages/AiAnalyst'
 import Reports from './pages/Reports'
 import SharedReport from './pages/SharedReport'
 import DatasetComparison from './pages/DatasetComparison'
@@ -44,6 +45,7 @@ function App() {
 
                 {/* Dataset-scoped but standalone (different interaction models) */}
                 <Route path="ai-insights" element={<ErrorBoundary><AIInsights /></ErrorBoundary>} />
+                <Route path="ai-analyst"  element={<ErrorBoundary><AiAnalyst /></ErrorBoundary>} />
                 <Route path="reports"     element={<ErrorBoundary><Reports /></ErrorBoundary>} />
                 <Route path="compare"     element={<ErrorBoundary><DatasetComparison /></ErrorBoundary>} />
 

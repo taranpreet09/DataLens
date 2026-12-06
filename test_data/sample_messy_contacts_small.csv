@@ -1,0 +1,245 @@
+order_id,order_date,customer_name,email,phone,country,category,quantity,unit_price,discount,shipping_days,order_total
+ORD-1001,08/08/2025,Hana Wilson,hana.wilson24@example.com,+1-555-737-3290,Germany,Home & Kitchen,5,278.47,5,5,"$1,392.35"
+ORD-1001,08/08/2025,Hana Wilson,hana.wilson24@example.com,+1-555-737-3290,Germany,Home & Kitchen,5,278.47,5,5,"$1,392.35"
+ORD-1002,08-Apr-2025,Lucas Wilson,lucas.wilson97@example.com,+1-555-374-1820,United States,Home & Kitchen,7,212.11,0,next day,1484.77
+ORD-1002,08-Apr-2025,Lucas Wilson,lucas.wilson97@example.com,+1-555-374-1820,United States,Home & Kitchen,7,212.11,0,next day,1484.77
+ORD-1003,17-Jan-2025,Lucas Miller,lucas.miller26@example.com,+1-555-402-2417,DE,Home & Kitchen,5,$215.47,5,5,1077.35
+ORD-1003,17-Jan-2025,Lucas Miller,lucas.miller26@example.com,+1-555-402-2417,DE,Home & Kitchen,5,$215.47,5,5,1077.35
+ORD-1004,06/06/2025,Alice Chen,alice.chen11@example.com,+1-555-206-9827,india,Electronics,3,121.66,5,5,364.98
+ORD-1004,06/06/2025,Alice Chen,alice.chen11@example.com,+1-555-206-9827,india,Electronics,3,121.66,5,5,364.98
+ORD-1005,2025-06-15,Alice Johnson,alice.johnson43@example.com,+1-555-316-3289,india,Apparel,1,96.43,10%,5,96.43
+ORD-1005,2025-06-15,Alice Johnson,alice.johnson43@example.com,+1-555-316-3289,india,Apparel,1,96.43,10%,5,96.43
+ORD-1006,09/01/2025,Sophia Johnson,sophia.johnson73@example.com,+1-555-683-4754,germany,Electronics,5,153.75,,N/A,$768.75
+ORD-1006,09/01/2025,Sophia Johnson,sophia.johnson73@example.com,+1-555-683-4754,germany,Electronics,5,153.75,,N/A,$768.75
+ORD-1007,2025-02-26,Elena Brown,elena.brown40@example.com,+1-555-971-8350,DE,Apparel,6,$312.59,0.10,next day,1875.54
+ORD-1007,2025-02-26,Elena Brown,elena.brown40@example.com,+1-555-971-8350,DE,Apparel,6,$312.59,0.10,next day,1875.54
+ORD-1008,05/19/2025,Priya Brown,priya.brown88@example.com,null,germany,OFFICE,5,239.45,15%,3,1197.25
+ORD-1008,05/19/2025,Priya Brown,priya.brown88@example.com,null,germany,OFFICE,5,239.45,15%,3,1197.25
+ORD-1009,17-Jan-2025,Priya Johnson,priya.johnson39@example.com,+1-555-234-6280,germany,Apparel,5,23.44,5,7,117.20
+ORD-1009,17-Jan-2025,Priya Johnson,priya.johnson39@example.com,+1-555-234-6280,germany,Apparel,5,23.44,5,7,117.20
+ORD-1010,2025/05/31,Priya Kim,priya.kim57@example.com,+1-555-426-9824,India,Home & Kitchen,5,198.15,10%,3,990.75
+ORD-1010,2025/05/31,Priya Kim,priya.kim57@example.com,+1-555-426-9824,India,Home & Kitchen,5,198.15,10%,3,990.75
+ORD-1011,08-Mar-2025,Alice Chen,alice.chen74@example.com,+1-555-694-5681,india,OFFICE,6,51.35,,3,308.10
+ORD-1012,28-Jan-2025,Hana Garcia,hana.garcia75@example.com,+1-555-580-3119,Germany,Electronics,2,386.96,0,7,773.92
+ORD-1013,2025/04/13,Liam Miller,liam.miller54@example.com,+1-555-237-7040,USA,Home & Kitchen,5,43.80,5,3,$219.00
+ORD-1013-DUP,2025/04/13,Liam Muller,liam.miller54@example.com,+1-555-237-7040,USA,Home & Kitchen,5,43.80,5,3,$219.00
+ORD-1014,2025/05/30,Sophia Taylor,sophia.taylor31@example.com,+1-555-604-6789,usa,Office,3,$247.92,10%,2,$743.76
+ORD-1014-DUP,2025/05/30,Sophia Tailor,sophia.taylor31@example.com,+1-555-604-6789,usa,Office,3,$247.92,10%,2,$743.76
+ORD-1015,08-Feb-2025,Bob Taylor,bob.taylor86@example.com,+1-555-429-8012,DE,Home & Kitchen,3,USD 125.34,10%,4 days,376.02
+ORD-1015-DUP,08-Feb-2025,Bob Tailor,bob.taylor86@example.com,+1-555-429-8012,DE,Home & Kitchen,3,USD 125.34,10%,4 days,376.02
+ORD-1016,2025-04-24,Marcus Patel,marcus.patel87@example.com,-,india,Electronics,8,179.01,5,4 days,1432.08
+ORD-1017,2025/08/30,Alice Taylor,alice.taylor11@example.com,+1-555-742-5076,United States,Electronics,7,$324.27,10%,7,"$2,269.89"
+ORD-1017-DUP,2025/08/30,Alice Tailor,alice.taylor11@example.com,+1-555-742-5076,United States,Electronics,7,$324.27,10%,7,"$2,269.89"
+ORD-1018,2025/09/20,Priya Patel,priya.patel70@example.com,+1-555-678-4267,India,electronics,7,351.38,10%,3,2459.66
+ORD-1019,2025-10-22,Sophia Chen,sophia.chen72@example.com,+1-555-920-7545,india,Home & Kitchen,8,157.33,0,4 days,1258.64
+ORD-1020,06/30/2025,Sophia Chen,,+1-555-358-2871,india,Home & Kitchen,2,356.60,15%,5,unknown
+ORD-1021,24-Nov-2025,Alice Taylor,alice.taylor9@example.com,+1-555-790-1990,usa,OFFICE,3,$366.34,15%,2,1099.02
+ORD-1022,10/23/2025,Bob Miller,bob.miller43@example.com,+1-555-434-3296,United States,Home & Kitchen,6,USD 235.98,0,N/A,"$1,415.88"
+ORD-1023,2025-11-09,Hana Wilson,hana.wilson57@example.com,+1-555-584-9174,USA,Office,5,USD 20.38,0,N/A,101.90
+ORD-1024,10-Jan-2025,Liam Chen,liam.chen93@example.com,+1-555-941-1842,usa,Home & Kitchen,1,$260.05,0,7,260.05
+ORD-1025,2025-08-10,Lucas Taylor,lucas.taylor67@example.com,+1-555-820-1244,United States,electronics,1,$81.99,0.10,N/A,81.99
+ORD-1026,2025-02-08,Daniel Garcia,daniel.garcia93@example.com,+1-555-402-1469,germany,electronics,3,243.07,0,3,$729.21
+ORD-1027,2025-03-11,Hana Garcia,hana.garcia31@example.com,+1-555-383-1567,IN,OFFICE,8,$261.84,10%,next day,2094.72
+ORD-1028,2025-10-25,Liam Miller,liam.miller18@example.com,+1-555-775-9619,DE,Home & Kitchen,5,$334.39,,5,unknown
+ORD-1029,2025-10-20,Priya Brown,priya.brown61@example.com,+1-555-630-5629,USA,Electronics,1,123.81,10%,4 days,123.81
+ORD-1030,2025/11/01,Lucas Wilson,lucas.wilson99@example.com,+1-555-942-8171,India,OFFICE,2,399.90,5,3,799.80
+ORD-1031,02/17/2025,Alice Garcia,alice.garcia18@example.com,+1-555-343-6406,DE,Apparel,6,92.11,5,5,552.66
+ORD-1032,2025/04/28,Priya Smith,priya.smith36@example.com,+1-555-240-1023,US,Office,6,355.71,0,3,2134.26
+ORD-1033,2025-08-23,Alice Wilson,alice.wilson92@example.com,+1-555-518-5288,IN,Home & Kitchen,2,$81.32,15%,next day,$162.64
+ORD-1034,2025-08-03,Liam Johnson,liam.johnson30@example.com,+1-555-283-3729,Germany,Office,5,$411.75,10%,5,2058.75
+ORD-1035,19-Mar-2025,Liam Brown,liam.brown17@example.com,+1-555-516-2066,India,Office,6,287.22,5,4 days,"$1,723.32"
+ORD-1036,03/11/2025,Liam Wilson,-,null,germany,electronics,5,$37.37,15%,4 days,186.85
+ORD-1037,2025/01/26,Sophia Garcia,sophia.garcia95@example.com,+1-555-252-2405,usa,Office,1,USD 303.44,10%,N/A,
+ORD-1038,26-Oct-2025,Alice Garcia,alice.garcia47@example.com,+1-555-286-7009,United States,Home & Kitchen,2,364.06,15%,2,728.12
+ORD-1039,2025/05/18,Hana Garcia,hana.garcia15@example.com,+1-555-418-4785,Germany,electronics,2,$309.70,0,7,$619.40
+ORD-1040,06-Jun-2025,Alice Garcia,alice.garcia23@example.com,+1-555-518-4105,india,Apparel,1,292.89,0.10,N/A,292.89
+ORD-1041,2025-02-14,Priya Taylor,priya.taylor92@example.com,+1-555-593-2767,india,OFFICE,2,237.03,,7,$474.06
+ORD-1042,23-Nov-2025,Alice Patel,alice.patel56@example.com,+1-555-602-4666,india,electronics,3,USD 251.24,10%,next day,753.72
+ORD-1043,07-Jun-2025,Hana Johnson,hana.johnson36@example.com,+1-555-834-2828,USA,electronics,6,$45.49,15%,N/A,272.94
+ORD-1044,2025-07-04,Bob Patel,bob.patel92@example.com,+1-555-694-2936,USA,Home & Kitchen,3,20.57,,5,61.71
+ORD-1045,08/31/2025,Liam Taylor,liam.taylor40@example.com,+1-555-244-7378,USA,Home & Kitchen,8,$401.05,5,2,3208.40
+ORD-1046,2025-06-14,Marcus Chen,marcus.chen32@example.com,+1-555-640-9059,india,OFFICE,7,187.71,0,5,1313.97
+ORD-1047,2025/04/04,Bob Miller,bob.miller54@example.com,+1-555-828-5685,india,OFFICE,2,243.73,10%,5,487.46
+ORD-1048,08/28/2025,Bob Kim,bob.kim82@example.com,+1-555-649-7635,india,Apparel,8,41.37,0,5,330.96
+ORD-1049,05/09/2025,Priya Miller,priya.miller29@example.com,+1-555-243-9926,Germany,Home & Kitchen,2,125.82,10%,N/A,251.64
+ORD-1050,2025-10-28,Hana Miller,hana.miller74@example.com,+1-555-308-5043,United States,Home & Kitchen,5,302.77,0,2,1513.85
+ORD-1051,07/22/2025,Alice Taylor,alice.taylor57@example.com,+1-555-394-3808,USA,Apparel,4,123.06,5,4 days,492.24
+ORD-1052,2025/09/27,Alice Miller,alice.miller78@example.com,+1-555-318-5463,germany,OFFICE,3,295.92,0,7,887.76
+ORD-1053,01/15/2025,Lucas Smith,lucas.smith11@example.com,+1-555-722-5658,IN,OFFICE,6,175.15,0.10,3,"$1,050.90"
+ORD-1054,04-Apr-2025,Daniel Miller,daniel.miller42@example.com,+1-555-382-3176,Germany,Apparel,8,$287.09,15%,N/A,2296.72
+ORD-1055,2025-08-21,Bob Taylor,bob.taylor41@example.com,+1-555-921-2968,Germany,OFFICE,3,33.37,0.10,N/A,100.11
+ORD-1056,2025/07/04,Alice Miller,alice.miller16@example.com,+1-555-453-6991,germany,electronics,6,78.98,10%,N/A,473.88
+ORD-1057,12-Jan-2025,Bob Smith,bob.smith36@example.com,+1-555-410-1557,India,Electronics,3,USD 230.52,5,3,691.56
+ORD-1058,01-May-2025,Elena Patel,elena.patel12@example.com,+1-555-457-7085,United States,Home & Kitchen,3,$220.77,5,3,662.31
+ORD-1059,05/08/2025,Hana Garcia,hana.garcia35@example.com,+1-555-822-7520,United States,electronics,7,125.31,5,N/A,877.17
+ORD-1060,2025-01-20,Lucas Kim,lucas.kim49@example.com,+1-555-892-3401,Germany,Home & Kitchen,4,$296.65,10%,5,1186.60
+ORD-1061,04/10/2025,Lucas Brown,lucas.brown52@example.com,+1-555-631-7203,IN,Electronics,2,$337.40,5,7,674.80
+ORD-1062,2025-07-21,Liam Smith,liam.smith43@example.com,+1-555-590-8886,USA,Home & Kitchen,5,144.94,,7,724.70
+ORD-1063,2025-11-12,Lucas Taylor,lucas.taylor23@example.com,+1-555-669-9494,Germany,Apparel,3,$164.77,10%,5,494.31
+ORD-1064,26-Jan-2025,Liam Kim,liam.kim78@example.com,+1-555-820-8809,Germany,Home & Kitchen,7,USD 367.49,,N/A,2572.43
+ORD-1065,2025-09-15,Bob Taylor,bob.taylor8@example.com,+1-555-235-7527,usa,Electronics,3,257.24,0.10,5,771.72
+ORD-1066,2025/09/14,Priya Miller,priya.miller62@example.com,+1-555-929-8083,US,Office,1,94.55,5,N/A,94.55
+ORD-1067,2025-02-19,Daniel Kim,daniel.kim60@example.com,N/A,germany,OFFICE,2,250.64,10%,7,501.28
+ORD-1068,2025-05-07,Bob Miller,bob.miller42@example.com,+1-555-865-4872,IN,OFFICE,4,155.12,15%,7,$620.48
+ORD-1069,2025/02/13,Marcus Wilson,unknown,+1-555-602-1253,DE,Home & Kitchen,4,372.30,10%,next day,1489.20
+ORD-1070,23-Jul-2025,Liam Kim,liam.kim99@example.com,+1-555-240-2184,DE,Home & Kitchen,2,USD 295.69,5,5,591.38
+ORD-1071,2025/01/22,Lucas Taylor,lucas.taylor91@example.com,+1-555-218-4046,usa,electronics,7,398.44,5,7,"$2,789.08"
+ORD-1072,04/26/2025,Sophia Kim,sophia.kim86@example.com,+1-555-224-6804,DE,OFFICE,2,$288.33,15%,7,576.66
+ORD-1073,07/05/2025,Alice Brown,alice.brown37@example.com,+1-555-458-9043,US,Electronics,5,407.24,,N/A,2036.20
+ORD-1074,2025/05/29,Sophia Chen,sophia.chen39@example.com,N/A,USA,Home & Kitchen,6,137.81,0,3,826.86
+ORD-1075,2025/08/06,Bob Garcia,bob.garcia29@example.com,+1-555-632-5884,IN,Apparel,1,185.16,0.10,3,185.16
+ORD-1076,2025/08/15,Liam Johnson,liam.johnson74@example.com,+1-555-341-7111,india,electronics,5,314.38,0,N/A,1571.90
+ORD-1077,26-Jan-2025,Liam Brown,null,+1-555-987-4984,USA,OFFICE,2,223.05,0,N/A,446.10
+ORD-1078,2025/01/12,Elena Wilson,elena.wilson86@example.com,-,India,Electronics,5,363.53,,7,1817.65
+ORD-1079,2025/09/09,Hana Johnson,hana.johnson62@example.com,+1-555-829-7314,india,Electronics,1,USD 159.69,10%,next day,$159.69
+ORD-1080,2025/04/02,Elena Brown,elena.brown45@example.com,+1-555-770-6761,United States,OFFICE,7,USD 105.29,5,4 days,737.03
+ORD-1081,2025/04/15,Hana Brown,hana.brown67@example.com,+1-555-560-2704,usa,electronics,3,USD 407.13,0,4 days,1221.39
+ORD-1082,02/18/2025,Marcus Chen,marcus.chen54@example.com,+1-555-789-1001,germany,electronics,6,$275.12,0,4 days,1650.72
+ORD-1083,2025/08/26,Marcus Taylor,marcus.taylor92@example.com,+1-555-478-1494,india,Office,2,82.79,0.10,N/A,165.58
+ORD-1084,2025-01-21,Sophia Kim,sophia.kim48@example.com,+1-555-884-9663,IN,Office,1,54.60,10%,3,54.60
+ORD-1085,02/06/2025,Liam Smith,liam.smith90@example.com,+1-555-823-9015,United States,Apparel,2,$324.60,,2,649.20
+ORD-1086,2025/03/22,Hana Garcia,hana.garcia85@example.com,+1-555-513-7472,IN,OFFICE,4,USD 270.76,5,4 days,1083.04
+ORD-1087,07/27/2025,Priya Johnson,priya.johnson50@example.com,+1-555-782-5887,United States,Apparel,4,120.24,15%,next day,N/A
+ORD-1088,18-Apr-2025,Hana Kim,hana.kim23@example.com,+1-555-952-9154,usa,OFFICE,4,$343.84,10%,7,1375.36
+ORD-1089,06-Oct-2025,Sophia Chen,sophia.chen68@example.com,+1-555-203-1928,usa,OFFICE,5,USD 38.27,0.10,4 days,191.35
+ORD-1090,2025-08-17,Sophia Brown,sophia.brown30@example.com,+1-555-220-9735,Germany,Home & Kitchen,4,$146.25,0.10,next day,$585.00
+ORD-1091,2025-05-27,Elena Smith,elena.smith93@example.com,+1-555-488-8580,USA,electronics,3,73.52,15%,5,220.56
+ORD-1092,2025/02/04,Sophia Kim,sophia.kim11@example.com,+1-555-937-8579,USA,Home & Kitchen,6,$261.76,15%,7,"$1,570.56"
+ORD-1093,23-Jun-2025,Alice Garcia,alice.garcia65@example.com,+1-555-387-9560,usa,Electronics,4,$308.36,0,4 days,1233.44
+ORD-1094,2025/09/02,Marcus Brown,unknown,+1-555-423-7701,germany,electronics,4,79.74,10%,2,$318.96
+ORD-1095,2025/08/02,Daniel Smith,daniel.smith38@example.com,+1-555-500-3154,india,Home & Kitchen,5,$144.03,,4 days,$720.15
+ORD-1096,2025-09-07,Hana Chen,hana.chen89@example.com,+1-555-267-7608,germany,Electronics,6,$108.86,0,7,653.16
+ORD-1097,2025/09/02,Elena Wilson,elena.wilson79@example.com,+1-555-450-1452,US,Apparel,4,$39.65,5,5,158.60
+ORD-1098,2025/10/09,Hana Taylor,hana.taylor93@example.com,+1-555-345-8852,US,Apparel,2,211.13,0,next day,$422.26
+ORD-1099,25-Oct-2025,Sophia Kim,sophia.kim53@example.com,+1-555-611-2216,germany,Office,N/A,256.17,15%,5,1537.02
+ORD-1100,02-Mar-2025,Liam Brown,liam.brown63@example.com,+1-555-961-4484,IN,Office,3,24.50,5,3,73.50
+ORD-1101,10-Oct-2025,Elena Patel,elena.patel48@example.com,unknown,USA,Apparel,5,43.33,0,next day,216.65
+ORD-1102,2025/05/16,Alice Miller,alice.miller67@example.com,+1-555-901-2199,Germany,Home & Kitchen,8,USD 386.95,,4 days,3095.60
+ORD-1103,2025-02-18,Daniel Brown,daniel.brown99@example.com,+1-555-793-3401,DE,Apparel,4,111.91,0,2,447.64
+ORD-1104,10-Sep-2025,Marcus Kim,marcus.kim33@example.com,+1-555-800-6626,IN,Electronics,8,223.97,10%,N/A,1791.76
+ORD-1105,02/28/2025,Lucas Taylor,lucas.taylor39@example.com,+1-555-516-7524,usa,Apparel,3,192.56,0.10,N/A,577.68
+ORD-1106,07/27/2025,Daniel Brown,daniel.brown4@example.com,+1-555-419-8514,DE,Apparel,1,68.18,5,2,$68.18
+ORD-1107,2025-08-27,Hana Wilson,hana.wilson59@example.com,+1-555-839-1809,India,Apparel,5,372.01,5,N/A,1860.05
+ORD-1108,05/18/2025,Marcus Smith,marcus.smith72@example.com,+1-555-306-2065,US,Apparel,7,288.85,15%,3,2021.95
+ORD-1109,2025/06/25,Priya Wilson,priya.wilson67@example.com,+1-555-968-3257,india,Electronics,8,169.91,0.10,7,1359.28
+ORD-1110,2025/10/09,Daniel Chen,daniel.chen64@example.com,+1-555-696-1963,india,Electronics,7,271.75,15%,2,"$1,902.25"
+ORD-1111,10-Apr-2025,Sophia Brown,sophia.brown84@example.com,+1-555-716-8575,usa,Home & Kitchen,4,189.49,5,5,757.96
+ORD-1112,2025-09-15,Elena Miller,elena.miller25@example.com,+1-555-253-6386,germany,Office,1,USD 117.91,5,3,117.91
+ORD-1113,20-Mar-2025,Alice Brown,alice.brown30@example.com,+1-555-935-1032,Germany,electronics,7,$285.70,0.10,3,1999.90
+ORD-1114,2025-02-16,Sophia Chen,-,+1-555-332-3472,India,Electronics,5,99.79,10%,2,498.95
+ORD-1115,2025/09/10,Liam Taylor,liam.taylor6@example.com,+1-555-910-4792,DE,Apparel,1,304.98,10%,7,304.98
+ORD-1116,2025/04/09,Hana Smith,hana.smith26@example.com,+1-555-225-4172,DE,Office,null,256.66,15%,7,1026.64
+ORD-1117,04/26/2025,Alice Chen,alice.chen92@example.com,+1-555-881-1917,US,Electronics,4,296.49,0.10,next day,"$1,185.96"
+ORD-1118,04-Oct-2025,Liam Garcia,liam.garcia57@example.com,+1-555-838-2985,india,Electronics,2,USD 69.21,5,7,138.42
+ORD-1119,2025-10-15,Sophia Chen,sophia.chen78@example.com,+1-555-548-6883,Germany,electronics,5,$393.24,10%,next day,1966.20
+ORD-1120,10/05/2025,Daniel Smith,daniel.smith88@example.com,+1-555-753-9827,IN,OFFICE,1,250.53,,4 days,250.53
+ORD-1121,25-Nov-2025,Priya Kim,priya.kim13@example.com,+1-555-573-8027,USA,electronics,2,382.29,0,2,764.58
+ORD-1122,2025/03/23,Priya Smith,-,+1-555-741-7037,United States,OFFICE,8,$250.37,10%,5,2002.96
+ORD-1123,2025-03-17,Liam Miller,liam.miller39@example.com,+1-555-719-6668,United States,Office,1,297.99,15%,4 days,297.99
+ORD-1124,04/11/2025,Alice Smith,alice.smith35@example.com,+1-555-861-3623,Germany,Office,2,398.52,0.10,2,797.04
+ORD-1125,30-Jun-2025,Marcus Smith,marcus.smith5@example.com,+1-555-251-5084,USA,OFFICE,2,$268.02,5,next day,536.04
+ORD-1126,2025/02/15,Priya Wilson,priya.wilson46@example.com,+1-555-356-5448,USA,Office,3,$393.09,,7,1179.27
+ORD-1127,06/30/2025,Elena Kim,elena.kim80@example.com,+1-555-479-9829,germany,Apparel,2,106.35,0,next day,212.70
+ORD-1128,02/04/2025,Lucas Wilson,lucas.wilson26@example.com,+1-555-306-8312,india,Apparel,unknown,322.61,15%,N/A,1290.44
+ORD-1129,2025/05/17,Elena Patel,elena.patel35@example.com,+1-555-335-3980,India,OFFICE,7,$147.48,,N/A,1032.36
+ORD-1130,2025/01/12,Elena Kim,elena.kim2@example.com,N/A,usa,Home & Kitchen,4,60.35,0,next day,241.40
+ORD-1131,2025-07-17,Alice Wilson,alice.wilson48@example.com,+1-555-364-5538,germany,Apparel,5,344.90,15%,7,1724.50
+ORD-1132,2025-08-19,Sophia Patel,sophia.patel18@example.com,+1-555-690-3063,US,Apparel,1,402.01,0,5,$402.01
+ORD-1133,09/08/2025,Liam Garcia,liam.garcia88@example.com,+1-555-234-1008,DE,Office,5,288.26,0.10,next day,"$1,441.30"
+ORD-1134,2025-05-01,Alice Brown,alice.brown28@example.com,+1-555-833-5522,usa,Office,4,400.89,10%,2,1603.56
+ORD-1135,30-Jan-2025,Daniel Miller,daniel.miller28@example.com,+1-555-211-5064,india,Electronics,7,119.05,,next day,833.35
+ORD-1136,04-Mar-2025,Sophia Garcia,sophia.garcia95@example.com,+1-555-557-3236,IN,Home & Kitchen,5,185.35,15%,next day,926.75
+ORD-1137,2025-07-31,Bob Smith,bob.smith83@example.com,+1-555-881-2806,germany,Home & Kitchen,6,227.30,0.10,4 days,1363.80
+ORD-1138,05/23/2025,Alice Miller,alice.miller90@example.com,+1-555-526-9344,India,OFFICE,1,USD 188.31,5,4 days,188.31
+ORD-1139,10/27/2025,Marcus Smith,marcus.smith99@example.com,+1-555-488-4554,IN,electronics,8,$279.94,15%,3,2239.52
+ORD-1140,2025/09/17,Hana Wilson,hana.wilson32@example.com,+1-555-454-4813,US,Office,5,$208.39,15%,3,"$1,041.95"
+ORD-1141,2025-07-19,Liam Chen,liam.chen19@example.com,+1-555-830-9706,IN,Electronics,6,187.50,10%,N/A,1125.00
+ORD-1142,2025/07/09,Bob Taylor,bob.taylor35@example.com,+1-555-910-1099,IN,Apparel,2,324.06,5,N/A,648.12
+ORD-1143,2025/04/25,Marcus Patel,marcus.patel71@example.com,+1-555-580-1785,india,Office,1,32.93,,next day,32.93
+ORD-1144,2025/02/06,Daniel Taylor,daniel.taylor48@example.com,+1-555-479-4788,US,OFFICE,3,$192.92,0.10,next day,578.76
+ORD-1145,2025/04/09,Daniel Chen,daniel.chen37@example.com,+1-555-802-2991,US,Electronics,6,23.01,15%,2,$138.06
+ORD-1146,2025/09/14,Marcus Patel,marcus.patel34@example.com,+1-555-901-1793,Germany,Electronics,7,76.57,10%,3,535.99
+ORD-1147,2025/01/23,Liam Chen,liam.chen16@example.com,+1-555-534-9355,usa,electronics,2,$400.83,0.10,2,$801.66
+ORD-1148,10/10/2025,Marcus Taylor,N/A,+1-555-915-1142,germany,Home & Kitchen,3,195.30,0.10,next day,$585.90
+ORD-1149,2025/09/30,Hana Johnson,hana.johnson90@example.com,+1-555-422-5748,india,Electronics,4,397.87,15%,7,1591.48
+ORD-1150,2025-11-23,Liam Wilson,liam.wilson56@example.com,+1-555-517-2253,Germany,Electronics,8,USD 26.07,5,N/A,208.56
+ORD-1151,2025/06/27,Bob Wilson,bob.wilson81@example.com,+1-555-912-1226,Germany,OFFICE,8,159.26,0.10,5,"$1,274.08"
+ORD-1152,08-Sep-2025,Priya Smith,priya.smith10@example.com,+1-555-815-4272,US,Office,7,234.60,0.10,next day,1642.20
+ORD-1153,11/17/2025,Daniel Johnson,daniel.johnson29@example.com,+1-555-375-2188,IN,Home & Kitchen,N/A,24.82,15%,7,173.74
+ORD-1154,08/09/2025,Liam Miller,liam.miller9@example.com,+1-555-936-4288,germany,Apparel,6,176.92,,3,1061.52
+ORD-1155,10-Nov-2025,Sophia Miller,sophia.miller99@example.com,+1-555-203-2067,DE,electronics,5,USD 157.14,5,N/A,785.70
+ORD-1156,13-Feb-2025,Elena Johnson,elena.johnson59@example.com,+1-555-474-8076,DE,OFFICE,8,$411.07,15%,next day,3288.56
+ORD-1157,04/05/2025,Liam Garcia,liam.garcia65@example.com,+1-555-753-5052,IN,OFFICE,2,$290.10,0,7,580.20
+ORD-1158,06/09/2025,Daniel Johnson,daniel.johnson74@example.com,+1-555-669-2637,United States,electronics,1,179.42,5,5,179.42
+ORD-1159,2025-03-11,Marcus Wilson,marcus.wilson75@example.com,+1-555-546-5214,India,Electronics,6,97.01,,7,582.06
+ORD-1160,03-Mar-2025,Bob Smith,bob.smith66@example.com,+1-555-858-2844,Germany,Office,6,306.37,5,2,"$1,838.22"
+ORD-1161,07-Nov-2025,Sophia Garcia,,+1-555-943-1196,india,electronics,5,$153.45,0.10,7,767.25
+ORD-1162,2025/08/23,Alice Garcia,alice.garcia55@example.com,+1-555-993-2907,India,electronics,6,330.70,5,3,"$1,984.20"
+ORD-1163,2025-09-07,Daniel Miller,daniel.miller16@example.com,+1-555-678-6275,India,Home & Kitchen,8,328.41,0.10,N/A,2627.28
+ORD-1164,06/22/2025,Sophia Brown,sophia.brown24@example.com,+1-555-396-6665,USA,Apparel,4,381.79,15%,7,1527.16
+ORD-1165,11/26/2025,Alice Smith,alice.smith17@example.com,+1-555-302-1692,germany,Home & Kitchen,2,USD 222.85,,2,445.70
+ORD-1166,29-Mar-2025,Bob Wilson,bob.wilson79@example.com,+1-555-450-7049,United States,Electronics,4,$289.29,,3,"$1,157.16"
+ORD-1167,07/02/2025,Elena Brown,elena.brown19@example.com,+1-555-699-4604,US,electronics,5,32.87,5,3,164.35
+ORD-1168,2025/07/17,Priya Chen,priya.chen35@example.com,+1-555-250-2432,india,electronics,4,$100.48,5,3,$401.92
+ORD-1169,12-Oct-2025,Lucas Patel,lucas.patel47@example.com,+1-555-546-7034,USA,Apparel,5,$119.67,0.10,next day,598.35
+ORD-1170,2025/08/03,Elena Chen,elena.chen13@example.com,+1-555-828-5765,india,Apparel,1,236.24,,N/A,236.24
+ORD-1171,2025-05-25,Hana Garcia,hana.garcia4@example.com,,IN,Apparel,1,$209.36,0.10,4 days,209.36
+ORD-1172,09/10/2025,Bob Chen,bob.chen88@example.com,+1-555-680-2366,Germany,OFFICE,2,104.72,0,2,209.44
+ORD-1173,20-Jan-2025,Lucas Patel,lucas.patel93@example.com,+1-555-758-4072,germany,OFFICE,5,USD 102.94,0.10,next day,514.70
+ORD-1174,2025/03/18,Alice Johnson,alice.johnson2@example.com,+1-555-954-1665,india,Home & Kitchen,8,$402.36,0.10,N/A,3218.88
+ORD-1175,08/04/2025,Daniel Johnson,daniel.johnson15@example.com,+1-555-227-3715,Germany,electronics,8,72.26,0.10,next day,578.08
+ORD-1176,10-Jan-2025,Bob Patel,bob.patel27@example.com,+1-555-222-8983,india,Home & Kitchen,7,414.03,10%,N/A,2898.21
+ORD-1177,03/27/2025,Hana Wilson,hana.wilson54@example.com,+1-555-574-6383,india,Office,2,336.75,0.10,5,$673.50
+ORD-1178,2025-10-03,Lucas Johnson,lucas.johnson57@example.com,+1-555-295-5230,USA,Office,6,$245.51,,next day,"$1,473.06"
+ORD-1179,22-Jun-2025,Daniel Brown,daniel.brown34@example.com,+1-555-797-8467,india,Office,4,264.37,0.10,7,1057.48
+ORD-1180,2025-04-13,Daniel Taylor,daniel.taylor43@example.com,+1-555-793-5212,United States,OFFICE,N/A,$274.75,,4 days,1373.75
+ORD-1181,29-Apr-2025,Elena Kim,elena.kim36@example.com,+1-555-285-8167,United States,Apparel,7,USD 395.16,10%,N/A,"$2,766.12"
+ORD-1182,2025/09/16,Marcus Johnson,marcus.johnson6@example.com,+1-555-512-7513,DE,Electronics,1,$172.76,10%,next day,$172.76
+ORD-1183,2025-06-03,Marcus Brown,marcus.brown5@example.com,+1-555-250-4288,India,Home & Kitchen,,44.41,15%,next day,355.28
+ORD-1184,10/21/2025,Liam Kim,liam.kim90@example.com,+1-555-962-3110,Germany,Office,6,344.42,0,next day,2066.52
+ORD-1185,04/08/2025,Bob Chen,bob.chen21@example.com,+1-555-304-7740,Germany,electronics,5,277.38,5,7,1386.90
+ORD-1186,06/05/2025,Hana Patel,hana.patel90@example.com,+1-555-730-3355,germany,electronics,7,USD 125.91,0,5,881.37
+ORD-1187,09/29/2025,Bob Patel,bob.patel4@example.com,+1-555-336-1663,India,Office,6,$80.45,5,3,482.70
+ORD-1188,31-Mar-2025,Marcus Johnson,marcus.johnson97@example.com,+1-555-781-6386,USA,Office,1,405.25,10%,4 days,$405.25
+ORD-1189,2025-07-07,Priya Garcia,priya.garcia81@example.com,,germany,electronics,4,$319.69,0.10,2,"$1,278.76"
+ORD-1190,2025/10/08,Daniel Taylor,daniel.taylor47@example.com,+1-555-679-6047,india,Office,5,291.86,,5,1459.30
+ORD-1191,30-Sep-2025,Elena Garcia,elena.garcia9@example.com,+1-555-584-6268,usa,Apparel,1,$304.88,0,5,304.88
+ORD-1192,2025/08/06,Liam Johnson,liam.johnson39@example.com,+1-555-487-2687,IN,Electronics,1,206.15,0.10,N/A,206.15
+ORD-1193,06/20/2025,Hana Smith,hana.smith44@example.com,+1-555-606-4023,India,electronics,8,276.50,0.10,5,2212.00
+ORD-1194,25-Jan-2025,Liam Taylor,liam.taylor8@example.com,+1-555-305-1021,IN,electronics,7,380.41,0,5,2662.87
+ORD-1195,2025/04/11,Hana Taylor,hana.taylor25@example.com,+1-555-821-7021,india,OFFICE,1,$409.36,5,7,409.36
+ORD-1196,2025-07-09,Sophia Patel,sophia.patel90@example.com,-,USA,Office,1,366.24,0.10,4 days,366.24
+ORD-1197,2025-06-15,Elena Chen,elena.chen88@example.com,+1-555-545-9481,US,Home & Kitchen,4,$222.76,0.10,next day,891.04
+ORD-1198,2025-08-15,Sophia Taylor,sophia.taylor80@example.com,+1-555-866-6348,US,electronics,-,USD 141.57,,next day,424.71
+ORD-1199,2025/02/28,Lucas Brown,N/A,+1-555-569-5277,IN,OFFICE,7,$320.40,,4 days,2242.80
+ORD-1200,26-Sep-2025,Liam Taylor,liam.taylor78@example.com,+1-555-514-2538,germany,electronics,7,256.17,0.10,2,1793.19
+ORD-1201,04/02/2025,Hana Patel,hana.patel47@example.com,+1-555-873-8663,USA,Apparel,2,320.23,15%,7,640.46
+ORD-1202,2025-10-25,Marcus Kim,marcus.kim72@example.com,+1-555-941-2030,United States,Electronics,3,261.97,15%,2,785.91
+ORD-1203,09/26/2025,Liam Miller,liam.miller89@example.com,+1-555-236-2153,India,Home & Kitchen,1,39.20,0.10,2,39.20
+ORD-1204,2025/07/04,Sophia Chen,sophia.chen54@example.com,+1-555-907-9543,DE,Apparel,8,275.43,15%,3,"$2,203.44"
+ORD-1205,04-Nov-2025,Sophia Miller,sophia.miller26@example.com,unknown,germany,Electronics,5,$381.91,15%,3,1909.55
+ORD-1206,2025-09-07,Marcus Taylor,marcus.taylor92@example.com,+1-555-375-3414,United States,Electronics,8,$140.85,5,5,N/A
+ORD-1207,10/24/2025,Elena Garcia,,+1-555-354-4258,Germany,electronics,2,286.85,0.10,4 days,$573.70
+ORD-1208,2025/02/17,Alice Chen,alice.chen3@example.com,+1-555-587-1565,usa,Home & Kitchen,2,314.09,0,4 days,628.18
+ORD-1209,05/11/2025,Liam Chen,liam.chen44@example.com,+1-555-474-2343,Germany,Electronics,2,84.48,5,N/A,168.96
+ORD-1210,09-May-2025,Priya Kim,priya.kim38@example.com,,US,Electronics,2,93.54,,7,187.08
+ORD-1211,2025/07/25,Hana Wilson,hana.wilson43@example.com,+1-555-999-7110,US,electronics,7,270.41,0,7,1892.87
+ORD-1212,2025-11-12,Marcus Taylor,marcus.taylor39@example.com,+1-555-627-8836,United States,Home & Kitchen,4,404.71,0.10,next day,1618.84
+ORD-1213,10/29/2025,Hana Brown,hana.brown18@example.com,+1-555-521-3760,United States,OFFICE,8,149.07,0.10,7,1192.56
+ORD-1214,2025/10/13,Hana Garcia,hana.garcia5@example.com,+1-555-902-8990,Germany,Electronics,2,$291.82,10%,2,583.64
+ORD-1215,13-Feb-2025,Alice Smith,alice.smith11@example.com,N/A,germany,OFFICE,1,31.31,,3,null
+ORD-1216,2025-07-27,Priya Johnson,priya.johnson89@example.com,+1-555-960-5211,IN,electronics,3,USD 241.53,5,next day,$724.59
+ORD-1217,2025/01/27,Liam Patel,liam.patel57@example.com,+1-555-739-8994,Germany,Apparel,2,$384.90,5,N/A,N/A
+ORD-1218,2025-07-18,Marcus Chen,marcus.chen26@example.com,+1-555-756-9461,india,OFFICE,8,$18.09,5,5,144.72
+ORD-1219,2025/03/24,Elena Smith,elena.smith2@example.com,+1-555-243-1447,Germany,Home & Kitchen,6,326.35,15%,next day,"$1,958.10"
+ORD-1220,26-Jul-2025,Bob Patel,bob.patel37@example.com,+1-555-837-2646,United States,Home & Kitchen,5,233.87,15%,7,1169.35
+ORD-1221,30-Apr-2025,Priya Wilson,unknown,+1-555-866-6105,United States,Home & Kitchen,4,$195.77,10%,N/A,783.08
+ORD-1222,2025-02-02,Elena Smith,elena.smith98@example.com,+1-555-807-2491,India,Apparel,2,$120.05,10%,next day,240.10
+ORD-1223,2025-03-05,Bob Patel,bob.patel14@example.com,+1-555-470-8135,USA,Office,,$81.62,,7,571.34
+ORD-1224,2025-01-28,Alice Brown,alice.brown62@example.com,+1-555-675-4316,IN,Apparel,4,$408.08,0.10,2,1632.32
+ORD-1225,03/01/2025,Marcus Smith,marcus.smith38@example.com,+1-555-823-6270,India,Electronics,3,USD 82.81,,4 days,$248.43
+ORD-1226,2025/02/23,Elena Miller,elena.miller64@example.com,+1-555-681-2411,india,OFFICE,3,394.82,,3,1184.46
+ORD-1227,26-Jun-2025,Alice Taylor,alice.taylor92@example.com,+1-555-869-6313,USA,Home & Kitchen,5,328.46,10%,N/A,1642.30
+ORD-1228,2025/01/25,Liam Smith,liam.smith17@example.com,+1-555-331-5907,IN,Home & Kitchen,3,73.94,5,7,221.82
+ORD-1229,2025-02-13,Bob Patel,bob.patel77@example.com,+1-555-827-2179,IN,electronics,4,126.73,10%,2,506.92
+ORD-1230,23-Oct-2025,Liam Brown,liam.brown27@example.com,-,Germany,electronics,4,$294.01,5,5,1176.04
