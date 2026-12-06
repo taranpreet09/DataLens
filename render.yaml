@@ -1,3 +1,5 @@
+Render
+ · YAML
 # DataLens - Render Blueprint (free plan). Place this file in the ROOT of your repo.
 # Service names must be unique on Render. If "datalens-api" is taken, rename it here
 # and use the same name in the URLs you enter when Render asks for them.
@@ -8,7 +10,7 @@ services:
     plan: free
     maxmemoryPolicy: noeviction
     ipAllowList: []            # private: only your Render services can connect
-
+ 
   # 2) Python service (ML, NLP, EDA)
   - type: web
     name: datalens-python
@@ -20,7 +22,7 @@ services:
     envVars:
       - key: PORT
         value: "8000"
-
+ 
   # 3) Node.js backend API
   - type: web
     name: datalens-api
@@ -34,10 +36,12 @@ services:
         sync: false
       - key: JWT_SECRET
         generateValue: true
-      - key: GEMINI_API_KEY
+      - key: LLM_PROVIDER          # AI provider used by the Intelligence Layer
+        value: groq
+      - key: GROQ_API_KEY          # from console.groq.com (starts with gsk_)
         sync: false
-      - key: GEMINI_MODEL_ID
-        value: gemini-2.5-flash
+      - key: GROQ_MODEL_ID
+        value: openai/gpt-oss-120b
       - key: INTELLIGENCE_LAYER_ENABLED
         value: "true"
       - key: REDIS_URL
@@ -45,11 +49,13 @@ services:
           type: keyvalue
           name: datalens-redis
           property: connectionString
-      - key: PYTHON_SERVICE_URL   # e.g. https://datalens-python.onrender.com
-        sync: false
-      - key: CORS_ORIGIN          # your frontend URL, e.g. https://datalens-web.onrender.com
-        sync: false
-
+      - key: PYTHON_SERVICE_URL   # change if Render adds a suffix to the service name
+        value: https://datalens-python.onrender.com
+      - key: CORS_ORIGIN          # your frontend URL; change if the name gets a suffix
+        value: https://datalens-web.onrender.com
+      - key: STORAGE_PATH
+        value: ./storage
+ 
   # 4) React frontend (static site)
   - type: web
     name: datalens-web
@@ -57,8 +63,8 @@ services:
     buildCommand: cd data_frontend && npm ci && npm run build
     staticPublishPath: data_frontend/dist
     envVars:
-      - key: VITE_API_URL         # e.g. https://datalens-api.onrender.com  (no trailing slash)
-        sync: false
+      - key: VITE_API_URL         # backend URL, no trailing slash; change if name gets a suffix
+        value: https://datalens-api.onrender.com
       - key: VITE_GOOGLE_CLIENT_ID   # optional; leave blank if not using Google sign-in
         sync: false
     routes:
